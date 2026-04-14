@@ -14,3 +14,5 @@ Resultado / Uso: La IA me dio una base de HTML y CSS aprovechando la estructura 
 4. Pregunta / Prompt: "Me sale un error en la consola de Angular que dice Property 'nombre' does not exist on type 'string'. Esto me pasa en el HTML cuando intento poner historial.universidad.nombre. ¿Cómo lo arreglo si en la interfaz de TypeScript puse que era un string?"
 
 Resultado / Uso: La IA me explicó que como estaba usando el populate en el backend, universidad ya no era solo un texto con el ID, sino que se convertía en un objeto. Por eso TypeScript se quejaba al intentar buscar el nombre dentro de un string. La solución fue cambiar el tipo a any en mi modelo del frontend. Con eso el error desapareció y ya pude ver el nombre de la universidad en la pantalla de detalles sin problemas.
+
+MODELO USADO: GEMINI gemini 3 flash
