@@ -1,0 +1,173 @@
+﻿
+> ea-backoffice-g5@0.0.0 build
+> ng build
+
+[33mÔØ»[39m Building...
+[32mÔ£ö[39m Building...
+[35mPrerendered 0 static routes.[39m
+Application bundle generation failed. [4.905 seconds] - 2026-04-14T11:29:46.410Z
+
+node.exe : [1m[33m[33mÔû▓ 
+[43;33m[[43;30mWARNING[43;
+33m][0m [1mNG8107: NG8107: 
+The left side of this 
+optional chain operation 
+does not include 'null' or 
+'undefined' in its type, 
+therefore the '?.' operator 
+can be replaced with the '.' 
+operator. Find more at https:
+//v21.angular.dev/extended-di
+agnostics/NG8107[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([1m[3  
+  3m[33mÔ...r-compiler][   
+ 0m:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+
+    src/app/components/histor
+ial-dashboard/historial-dashb
+oard.html:37:40:
+[37m      37 Ôöé ...      
+{{ historial.universidad?.[3
+2mnombre[37m || 
+historial.universidad }}
+         ÔòÁ                 
+                   
+[32m~~~~~~[0m
+
+  Warning occurs in the 
+template of component 
+HistorialDashboard.
+
+    src/app/components/histor
+ial-dashboard/historial-dashb
+oard.ts:12:15:
+[37m      12 Ôöé   
+templateUrl: [32m'./historia
+l-dashboard.html'[37m
+         ÔòÁ                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWAR
+NING[43;33m][0m 
+[1mNG8107: NG8107: The left 
+side of this optional chain 
+operation does not include 
+'null' or 'undefined' in its 
+type, therefore the '?.' 
+operator can be replaced 
+with the '.' operator. Find 
+more at https://v21.angular.d
+ev/extended-diagnostics/NG810
+7[0m [1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components/histor
+ial-detail/historial-detail.h
+tml:16:54:
+[37m      16 Ôöé ...tada: 
+{{ historial.universidad?.[3
+2mnombre[37m || 
+historial.universidad }}
+         ÔòÁ                 
+                   
+[32m~~~~~~[0m
+
+  Warning occurs in the 
+template of component 
+HistorialDetail.
+
+    src/app/components/histor
+ial-detail/historial-detail.t
+s:11:15:
+[37m      11 Ôöé   
+templateUrl: [32m'./historia
+l-detail.html'[37m
+         ÔòÁ                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41
+;97mERROR[41;31m][0m 
+[1mTS2339: Property 
+'nombre' does not exist on 
+type 'string'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components/histor
+ial-dashboard/historial-dashb
+oard.html:37:40:
+[37m      37 Ôöé ...      
+{{ historial.universidad?.[3
+2mnombre[37m || 
+historial.universidad }}
+         ÔòÁ                 
+                   
+[32m~~~~~~[0m
+
+  Error occurs in the 
+template of component 
+HistorialDashboard.
+
+    src/app/components/histor
+ial-dashboard/historial-dashb
+oard.ts:12:15:
+[37m      12 Ôöé   
+templateUrl: [32m'./historia
+l-dashboard.html'[37m
+         ÔòÁ                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR
+[41;31m][0m [1mTS2339: 
+Property 'nombre' does not 
+exist on type 'string'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components/histor
+ial-detail/historial-detail.h
+tml:16:54:
+[37m      16 Ôöé ...tada: 
+{{ historial.universidad?.[3
+2mnombre[37m || 
+historial.universidad }}
+         ÔòÁ                 
+                   
+[32m~~~~~~[0m
+
+  Error occurs in the 
+template of component 
+HistorialDetail.
+
+    src/app/components/histor
+ial-detail/historial-detail.t
+s:11:15:
+[37m      11 Ôöé   
+templateUrl: [32m'./historia
+l-detail.html'[37m
+         ÔòÁ                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m
+
+[39m[22m
